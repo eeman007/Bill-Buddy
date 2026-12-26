@@ -1,0 +1,6 @@
+{
+  "name": "Bill Buddy",
+  "description": "Understand your electricity bill in seconds with simple English and Urdu explanations, charge breakdowns, and saving tips for families in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
